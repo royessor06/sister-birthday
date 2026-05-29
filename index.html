@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Joyeux Anniversaire Eveil ✨</title>
+    
+    <!-- Google Fonts pour plus d'élégance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:wght@300;400;600;700&family=Great+Vibes&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Particules d'or en fond -->
+    <div class="gold-particles" id="goldParticles"></div>
+    
+    <!-- Conteneur principal -->
+    <div class="main-wrapper">
+        
+        <!-- Écran d'accueil -->
+        <div class="welcome-screen" id="welcomeScreen">
+            <div class="ornament-top">✦ ✦ ✦</div>
+            
+            <div class="welcome-content">
+                <div class="floral-border-top"></div>
+                
+                <h1 class="elegant-title">
+                    <span class="title-line">Un message</span>
+                    <span class="title-line gold-text">précieux</span>
+                    <span class="title-line">t'attend</span>
+                </h1>
+                
+                <p class="date-display">30 Mai 2026</p>
+                
+                <div class="heart-container">
+                    <button class="heart-button" id="revealButton">
+                        <svg class="heart-svg" viewBox="0 0 100 100">
+                            <path d="M50 88 C20 65 5 45 5 28 C5 14 17 5 28 5 C37 5 45 12 50 20 C55 12 63 5 72 5 C83 5 95 14 95 28 C95 45 80 65 50 88Z" 
+                                  fill="url(#goldGradient)" stroke="url(#roseGold)" stroke-width="1.5"/>
+                            <defs>
+                                <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#d4a574;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#f4d0a3;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#c9975a;stop-opacity:1" />
+                                </linearGradient>
+                                <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#e8b4b8;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#d4a574;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span class="heart-glow"></span>
+                    </button>
+                </div>
+                
+                <p class="invitation-text">
+                    Si tu es ici, c'est que c'est <span class="highlight-name">toi, Eveil</span>
+                </p>
+                <p class="instruction-text">
+                    Clique sur le cœur pour découvrir<br>le message qui t'attend
+                </p>
+                
+                <div class="signature-preview">
+                    <span class="signature-line">Avec tout mon amour,</span>
+                    <span class="signature-name">ton grand frère</span>
+                </div>
+                
+                <div class="floral-border-bottom"></div>
+            </div>
+            
+            <div class="ornament-bottom">✦ ✦ ✦</div>
+        </div>
+        
+        <!-- Écran message -->
+        <div class="message-screen hidden" id="messageScreen">
+            <div class="message-card">
+                <div class="card-inner">
+                    <div class="card-ornament-top">
+                        <span class="ornament-diamond">◆</span>
+                        <span class="ornament-sparkle">✧</span>
+                        <span class="ornament-diamond">◆</span>
+                    </div>
+                    
+                    <h2 class="birthday-heading">
+                        <span class="heading-light">Joyeux</span>
+                        <span class="heading-bold">Anniversaire</span>
+                    </h2>
+                    
+                    <div class="sister-fullname">
+                        SAVY Pap Eveil Nouwègnon
+                    </div>
+                    
+                    <div class="age-celebration">
+                        <span class="age-number">16</span>
+                        <span class="age-text">printemps</span>
+                    </div>
+                    
+                    <div class="divider-elegant">
+                        <span class="divider-line"></span>
+                        <span class="divider-icon">❀</span>
+                        <span class="divider-line"></span>
+                    </div>
+                    
+                    <div class="personal-message">
+                        <p class="message-paragraph">
+                            Ma très chère petite sœur,
+                        </p>
+                        <p class="message-paragraph">
+                            En ce jour si spécial, je voulais créer quelque chose d'unique pour toi. 
+                            Quelque chose qui ressemble à la personne extraordinaire que tu es.
+                        </p>
+                        <p class="message-paragraph">
+                            Tu as aujourd'hui seize ans. Seize années à illuminer nos vies, 
+                            à répandre ta joie et ta douceur partout où tu passes.
+                        </p>
+                        <p class="message-paragraph highlight-message">
+                            Que cette nouvelle année t'apporte tous les bonheurs du monde, 
+                            que tes rêves les plus fous se réalisent et que tu continues 
+                            à t'épanouir comme la merveilleuse jeune femme que tu deviens.
+                        </p>
+                        <p class="message-paragraph">
+                            Je suis infiniment fier d'être ton grand frère. 
+                            Tu mérites tout l'amour et la beauté que la vie peut offrir.
+                        </p>
+                    </div>
+                    
+                    <div class="divider-elegant">
+                        <span class="divider-line"></span>
+                        <span class="divider-icon">❀</span>
+                        <span class="divider-line"></span>
+                    </div>
+                    
+                    <div class="brother-signature">
+                        <p class="signature-from">Avec tout mon amour,</p>
+                        <p class="signature-brother">SAVY Roy Essor Nounangnon</p>
+                        <p class="signature-role">Ton grand frère qui t'adore</p>
+                    </div>
+                    
+                    <div class="date-commemorative">
+                        <span class="date-dot">•</span>
+                        30 mai 2026
+                        <span class="date-dot">•</span>
+                    </div>
+                    
+                    <div class="card-ornament-bottom">
+                        <span class="ornament-diamond">◆</span>
+                        <span class="ornament-sparkle">✧</span>
+                        <span class="ornament-diamond">◆</span>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="back-button" id="backButton">
+                <span class="back-arrow">←</span> Revenir
+            </button>
+        </div>
+    </div>
+    
+    <!-- Pétales qui tombent -->
+    <div class="falling-petals" id="fallingPetals"></div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
